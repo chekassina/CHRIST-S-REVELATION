@@ -1,0 +1,6 @@
+{
+  "name": "Christ's Revelation International Church",
+  "description": "A modern, secure, and mobile-friendly online ministry hub featuring service times, leadership profiles, sermon archives, church store, events registration, online giving, prayer and testimony boards, and a powerful content management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
